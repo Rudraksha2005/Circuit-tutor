@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circuit Design Q&A Tutor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Circuit Design Q&A Tutor</h1>
+
+        <p>Ask any electronics or circuit-related question.</p>
+
+        <input
+            type="text"
+            id="question"
+            placeholder="Example: What is Ohm's Law?"
+        >
+
+        <br><br>
+
+        <button onclick="askQuestion()">
+            Ask AI
+        </button>
+
+        <br><br>
+
+        <div id="answer">
+            AI answer will appear here...
+        </div>
+        <h2>Current Calculator</h2>
+
+<input type="number" id="voltage"
+placeholder="Enter Voltage (V)">
+
+<br><br>
+
+<input type="number" id="resistance"
+placeholder="Enter Resistance (Ω)">
+
+<br><br>
+
+<button onclick="calculateCurrent()">
+    Calculate Current
+</button>
+
+<br><br>
+
+<div id="result">
+    Result will appear here
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
