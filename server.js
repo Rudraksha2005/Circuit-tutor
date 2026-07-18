@@ -1,3 +1,4 @@
+require("dotenv").config();
 const express = require("express");
 const cors = require("cors");
 const { GoogleGenAI } = require("@google/genai");
@@ -8,7 +9,7 @@ app.use(cors());
 app.use(express.json());
 
 const ai = new GoogleGenAI({
-    apiKey: "AQ.Ab8RN6KZK314uxhj_hIpR3Im75nG4QQeph-xpUlWEk6oDLEvhg"
+    apiKey: process.env.GEMINI_API_KEY
 });
 
 app.post("/ask", async (req, res) => {
